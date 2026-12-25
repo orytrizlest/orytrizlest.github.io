@@ -1,0 +1,914 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>www.性屋娱乐 com_两性健康科普_情感生活社区</title>
+<meta name="description" content="性屋娱乐，专注成年人两性健康科普与情感生活方式，提供亲密关系沟通、身心养护与理性健康的成人娱乐观内容，陪伴每一段坦诚温暖的关系。">
+<meta name="keywords" content="性屋娱乐,www.性屋娱乐 com,两性健康科普,情感生活,亲密关系沟通,成年人身心养护">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.xingwuyule.com/">
+<meta property="og:title" content="www.性屋娱乐 com_两性健康科普_情感生活社区">
+<meta property="og:description" content="专注成年人两性健康科普与情感生活方式的内容社区，理性、专业、彼此尊重。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --purple:#4a2c7a;
+  --purple-deep:#2b1a4d;
+  --rose:#d9527a;
+  --rose-soft:#fbe9ef;
+  --ink:#282537;
+  --muted:#6b6880;
+  --bg:#f7f6fb;
+  --card:#ffffff;
+  --line:#e6e3f0;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(43,26,77,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.78;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--purple);text-decoration:none;}
+a:hover{color:var(--rose);}
+button{font-family:inherit;}
+:focus-visible{outline:3px solid rgba(217,82,122,.55);outline-offset:2px;border-radius:8px;}
+.wrap{width:min(1120px,92vw);margin-inline:auto;}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.9);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;position:relative;
+}
+.logo{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:1.25rem;font-weight:800;letter-spacing:.06em;
+  color:var(--purple-deep);
+}
+.logo .dot{
+  width:.6rem;height:.6rem;border-radius:50%;
+  background:var(--rose);box-shadow:0 0 0 4px var(--rose-soft);
+}
+.nav-toggle{
+  display:none;align-items:center;gap:.4rem;
+  border:1px solid var(--line);background:#fff;color:var(--purple-deep);
+  padding:.4rem .7rem;border-radius:10px;cursor:pointer;font-size:.9rem;
+}
+.nav-list{
+  display:flex;align-items:center;gap:.25rem;list-style:none;margin:0;padding:0;
+}
+.nav-list a{
+  display:inline-block;padding:.45rem .75rem;border-radius:999px;
+  color:var(--ink);font-size:.95rem;transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--rose-soft);color:var(--purple-deep);}
+.nav-list a.is-active{background:var(--purple);color:#fff;}
+
+/* ---------- hero ---------- */
+.hero{
+  background:linear-gradient(135deg,#2b1a4d 0%,#4a2c7a 55%,#7d3f6d 100%);
+  color:#fff;padding:clamp(2.8rem,7vw,5.5rem) 0;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;
+}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;
+  padding:.3rem .85rem;border-radius:999px;
+  background:rgba(255,255,255,.14);color:#ffd9e4;margin:0 0 1rem;
+}
+.hero h1{
+  font-size:clamp(1.65rem,4.2vw,2.7rem);
+  line-height:1.32;margin:0 0 1rem;font-weight:800;
+}
+.hero p{margin:0 0 1.6rem;color:#e6dcf5;font-size:clamp(.95rem,1.6vw,1.06rem);max-width:38em;}
+.btn{
+  display:inline-block;padding:.8rem 1.6rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:none;cursor:pointer;
+  transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--rose);color:#fff;box-shadow:0 8px 22px rgba(217,82,122,.35);}
+.btn-primary:hover{background:#c2436a;transform:translateY(-2px);color:#fff;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.32);margin-left:.6rem;}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;}
+.hero-figure img{border-radius:20px;box-shadow:0 24px 50px rgba(20,8,40,.42);}
+.hero-stats{
+  display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;
+  border-top:1px solid rgba(255,255,255,.18);padding-top:1.4rem;
+}
+.hero-stats div strong{display:block;font-size:1.3rem;color:#ffd9e4;}
+.hero-stats div span{font-size:.85rem;color:#cfc4e8;}
+
+/* ---------- sections ---------- */
+section{padding:clamp(2.4rem,6vw,4.2rem) 0;}
+.section-head{max-width:44em;margin-bottom:2rem;}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.95rem);margin:0 0 .7rem;color:var(--purple-deep);line-height:1.4;
+}
+.section-head p{margin:0;color:var(--muted);font-size:.98rem;}
+.tagline{
+  color:var(--rose);font-weight:700;font-size:.82rem;letter-spacing:.16em;margin:0 0 .6rem;
+}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center;}
+.about-grid p{margin:0 0 1rem;color:#454158;font-size:.98rem;}
+.about-figure img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.pill-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.5rem;}
+.pill{
+  font-size:.82rem;padding:.3rem .8rem;border-radius:999px;
+  background:#fff;border:1px solid var(--line);color:var(--purple);
+}
+
+/* columns cards */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem;}
+.info-card{
+  background:var(--card);border-radius:var(--radius);padding:1.5rem 1.4rem;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.info-card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(43,26,77,.14);border-color:#d9d2ec;}
+.info-card h3{margin:.2rem 0 .6rem;font-size:1.08rem;color:var(--purple-deep);}
+.info-card p{margin:0;color:var(--muted);font-size:.93rem;}
+.icon-badge{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--rose-soft);color:var(--purple);font-weight:800;font-size:1rem;margin-bottom:.7rem;
+}
+
+/* articles */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;
+}
+.search-box{
+  flex:1 1 260px;display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;
+}
+.search-box input{
+  border:none;outline:none;background:transparent;width:100%;font-size:.94rem;color:var(--ink);
+}
+.search-box span{color:var(--muted);font-size:.95rem;}
+.tag-btn{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--muted);cursor:pointer;font-size:.88rem;
+  transition:all .2s;
+}
+.tag-btn:hover{border-color:var(--rose);color:var(--rose);}
+.tag-btn.is-active{background:var(--purple);border-color:var(--purple);color:#fff;}
+.article-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem;}
+.article-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.article-card:hover{transform:translateY(-6px);box-shadow:0 20px 44px rgba(43,26,77,.16);}
+.article-card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.article-body{padding:1.2rem 1.3rem 1.1rem;display:flex;flex-direction:column;flex:1;}
+.article-body .cat{
+  align-self:flex-start;font-size:.76rem;letter-spacing:.08em;
+  background:var(--rose-soft);color:var(--rose);padding:.2rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.article-body h3{margin:0 0 .55rem;font-size:1.05rem;line-height:1.5;color:var(--purple-deep);}
+.article-body p{margin:0 0 .9rem;color:var(--muted);font-size:.9rem;flex:1;}
+.article-foot{
+  display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  border-top:1px solid var(--line);padding-top:.7rem;font-size:.84rem;color:var(--muted);
+}
+.author-link{
+  border:none;background:none;color:var(--purple);cursor:pointer;font-size:.84rem;
+  padding:.1rem .2rem;border-radius:6px;text-decoration:underline dotted;
+}
+.action-group{display:flex;gap:.4rem;align-items:center;}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.28rem .7rem;font-size:.82rem;cursor:pointer;
+  transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--rose);color:var(--rose);}
+.icon-btn.liked{background:var(--rose-soft);border-color:var(--rose);color:var(--rose);}
+.icon-btn.saved{background:#efe9fb;border-color:var(--purple);color:var(--purple);}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem 1rem;
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);font-size:.94rem;
+}
+
+/* voice / numbers */
+.band{
+  background:linear-gradient(135deg,#f3eefb 0%,#fdf2f6 100%);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+}
+.voice-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem;}
+.voice-card{
+  background:#fff;border-radius:var(--radius);padding:1.4rem;
+  box-shadow:var(--shadow);border:1px solid var(--line);
+}
+.voice-card blockquote{margin:0 0 .9rem;color:#403c55;font-size:.95rem;}
+.voice-meta{display:flex;align-items:center;gap:.7rem;}
+.voice-meta img{width:2.6rem;height:2.6rem;border-radius:50%;object-fit:cover;}
+.voice-meta strong{display:block;font-size:.9rem;color:var(--purple-deep);}
+.voice-meta span{font-size:.8rem;color:var(--muted);}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:700;color:var(--purple-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q .plus{color:var(--rose);font-size:1.1rem;transition:transform .25s;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{
+  display:none;padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.92rem;
+}
+.faq-item.open .faq-a{display:block;}
+
+/* footer */
+.site-footer{
+  background:var(--purple-deep);color:#cfc4e8;padding:clamp(2.2rem,5vw,3.4rem) 0 1.6rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h4{color:#fff;margin:0 0 .9rem;font-size:1rem;}
+.site-footer p{margin:0 0 .7rem;font-size:.9rem;}
+.footer-links{list-style:none;margin:0;padding:0;}
+.footer-links li{margin-bottom:.5rem;}
+.footer-links a{color:#cfc4e8;font-size:.9rem;}
+.footer-links a:hover{color:#ffd9e4;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#a99fc6;
+}
+.footer-bottom a{color:#ffd9e4;}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--purple-deep);color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(27,15,49,.6);z-index:100;
+  display:flex;align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal[hidden]{display:none;}
+.modal-card{
+  background:#fff;border-radius:18px;max-width:420px;width:100%;
+  padding:1.8rem;box-shadow:0 30px 70px rgba(20,8,40,.4);position:relative;
+  animation:pop .25s ease;
+}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.97);}to{opacity:1;transform:none;}}
+.modal-card h3{margin:0 0 .5rem;color:var(--purple-deep);font-size:1.1rem;}
+.modal-card p{margin:0 0 .9rem;color:var(--muted);font-size:.92rem;}
+.modal-close{
+  position:absolute;top:.7rem;right:.8rem;border:none;background:var(--rose-soft);
+  color:var(--purple-deep);width:2rem;height:2rem;border-radius:50%;cursor:pointer;font-size:1rem;
+}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:none;background:var(--purple);color:#fff;cursor:pointer;font-size:1rem;
+  box-shadow:0 10px 24px rgba(43,26,77,.3);opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{max-width:520px;}
+  .about-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{line-height:1.72;}
+  .nav-toggle{display:inline-flex;}
+  .nav-list{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    background:#fff;border:1px solid var(--line);border-radius:14px;
+    padding:.7rem;box-shadow:0 18px 40px rgba(43,26,77,.16);
+  }
+  .nav-list.open{display:flex;}
+  .nav-list a{display:block;padding:.7rem .9rem;border-radius:10px;}
+  .hero{padding:2.4rem 0 2.8rem;}
+  .hero-stats{gap:1.1rem;}
+  .btn-ghost{margin-left:0;margin-top:.6rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .article-grid{grid-template-columns:1fr;}
+  .to-top{right:.9rem;bottom:1rem;width:2.6rem;height:2.6rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="性屋娱乐首页"><span class="dot" aria-hidden="true"></span>性屋娱乐</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#about">品牌主张</a></li>
+        <li><a href="#columns">内容栏目</a></li>
+        <li><a href="#insights">精选资讯</a></li>
+        <li><a href="#voices">读者声音</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">成年人 · 亲密生活内容社区</p>
+        <h1>性屋娱乐：让成年人的亲密话题被认真对待</h1>
+        <p>从身体养护到关系沟通，性屋娱乐以理性、专业与彼此尊重为前提，提供可查证的健康知识、可落地的相处建议，以及一个不必遮掩情绪的交流空间。我们相信，坦诚本身就是一种安全感。</p>
+        <div>
+          <a class="btn btn-primary" href="#insights">浏览精选资讯</a>
+          <a class="btn btn-ghost" href="#columns">了解内容栏目</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>320+</strong><span>篇健康科普长文</span></div>
+          <div><strong>14</strong><span>位特约审稿顾问</span></div>
+          <div><strong>6</strong><span>大内容栏目持续更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/xwyhero/900/720" alt="性屋娱乐编辑部关于亲密关系与健康科普的专题配图" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about-grid">
+      <div>
+        <p class="tagline">关于我们 / BRAND</p>
+        <h2>一个把分寸感放在第一位的内容品牌</h2>
+        <p>性屋娱乐创立于对“说不出口”的观察。我们发现，许多成年人的困扰并不来自知识的匮乏，而是缺少一个可以安静阅读、不被评判的地方。因此我们把内容拆成两条线：一条讲身体，一条讲关系，两条线始终交汇。</p>
+        <p>在内容生产上，我们坚持三件事：所有涉及健康的内容须经医学顾问审读；所有涉及个人经验的内容都会标注主观视角；所有涉及隐私的操作都默认以保护读者为优先。</p>
+        <p>我们不生产猎奇，不消费焦虑，也不制造“标准答案”。亲密生活没有统一模板，但可以有更清醒的选择——这正是性屋娱乐希望陪你完成的部分。</p>
+        <div class="pill-row">
+          <span class="pill">医学顾问审读</span>
+          <span class="pill">尊重与同意原则</span>
+          <span class="pill">隐私优先设计</span>
+          <span class="pill">不猎奇不焦虑</span>
+        </div>
+      </div>
+      <figure class="about-figure">
+        <img src="https://picsum.photos/seed/xwyabout/860/680" alt="性屋娱乐内容团队在进行健康科普选题讨论的工作场景" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section id="columns">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="tagline">内容栏目 / COLUMNS</p>
+        <h2>六大栏目，覆盖亲密生活的全周期</h2>
+        <p>从初识沟通到长期相伴，从身体信号到情绪边界，我们用固定的栏目结构，把复杂的议题拆成可以慢慢读完的段落。</p>
+      </div>
+      <div class="card-grid">
+        <article class="info-card">
+          <div class="icon-badge" aria-hidden="true">01</div>
+          <h3>亲密关系沟通</h3>
+          <p>把“你懂我意思吧”换成清晰表达。这里讨论需求表达、节奏差异、争执修复与长期关系中的新鲜感维护。</p>
+        </article>
+        <article class="info-card">
+          <div class="icon-badge" aria-hidden="true">02</div>
+          <h3>身心养护</h3>
+          <p>睡眠、激素、情绪与体感之间的关系，日常可执行的养护清单，以及什么时候该去看医生而不是继续搜索。</p>
+        </article>
+        <article class="info-card">
+          <div class="icon-badge" aria-hidden="true">03</div>
+          <h3>健康科普</h3>
+          <p>避孕方式的适配对比、常见误区解析、体检项目说明，均附顾问审读与可查证来源建议。</p>
+        </article>
+        <article class="info-card">
+          <div class="icon-badge" aria-hidden="true">04</div>
+          <h3>自我认知</h3>
+          <p>独处能力、身体自信、边界感建立。先认识自己，再谈与他人的靠近，这也是我们最看重的栏目之一。</p>
+        </article>
+        <article class="info-card">
+          <div class="icon-badge" aria-hidden="true">05</div>
+          <h3>情感陪伴</h3>
+          <p>关于陪伴的再定义：不一定要做什么，才叫在一起。适合异地、长期关系与低欲望阶段的读者。</p>
+        </article>
+        <article class="info-card">
+          <div class="icon-badge" aria-hidden="true">06</div>
+          <h3>品牌观点</h3>
+          <p>我们的编辑原则、内容分级标准与社区公约，公开接受读者监督，也欢迎直接留言批评。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="insights">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="tagline">精选资讯 / INSIGHTS</p>
+        <h2>近期值得花十分钟读完的八篇</h2>
+        <p>可以用关键词搜索，也可以按栏目筛选。点击作者名，可以查看撰写者的方向与审稿背景。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索资讯关键词，例如：沟通、避孕、边界" aria-label="搜索资讯">
+        </label>
+        <button class="tag-btn is-active" data-filter="all">全部</button>
+        <button class="tag-btn" data-filter="关系沟通">关系沟通</button>
+        <button class="tag-btn" data-filter="身心养护">身心养护</button>
+        <button class="tag-btn" data-filter="健康科普">健康科普</button>
+        <button class="tag-btn" data-filter="自我认知">自我认知</button>
+        <button class="tag-btn" data-filter="品牌观点">品牌观点</button>
+      </div>
+
+      <div class="article-grid" id="articleGrid">
+
+        <article class="article-card" data-cat="关系沟通" data-title="亲密关系中的沟通节奏：从“我以为你懂”到“我明确说出”">
+          <img src="https://picsum.photos/seed/xwy1/640/420" alt="两人在客厅沙发上平静交谈的亲密关系沟通场景" loading="lazy">
+          <div class="article-body">
+            <span class="cat">关系沟通</span>
+            <h3>亲密关系中的沟通节奏：从“我以为你懂”到“我明确说出”</h3>
+            <p>默契不是猜出来的，是练出来的。本文给出三段式表达法：描述感受、提出请求、留出选择权，让对话不再是试探。</p>
+            <div class="article-foot">
+              <button class="author-link" data-author="林知遥" data-bio="性屋娱乐关系沟通栏目主笔，长期关注亲密关系中的表达障碍与修复机制，累计撰写专题四十余篇。" data-role="特约专栏作者">林知遥</button>
+              <div class="action-group">
+                <button class="icon-btn like-btn" data-count="128">♡ <span>128</span></button>
+                <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="身心养护" data-title="成年人的身体养护清单：睡眠、激素与情绪的三角关系">
+          <img src="https://picsum.photos/seed/xwy2/640/420" alt="卧室清晨光线与整洁床品，象征成年人睡眠与身体养护" loading="lazy">
+          <div class="article-body">
+            <span class="cat">身心养护</span>
+            <h3>成年人的身体养护清单：睡眠、激素与情绪的三角关系</h3>
+            <p>疲惫感未必是懒惰，可能是节律被打乱。一份可打印的周计划表，帮你把睡眠、运动与情绪记录放在同一张纸上。</p>
+            <div class="article-foot">
+              <button class="author-link" data-author="周予安" data-bio="性屋娱乐身心养护栏目编辑，医学顾问团队联络人，负责健康类内容的资料核对与来源标注。" data-role="健康内容编辑">周予安</button>
+              <div class="action-group">
+                <button class="icon-btn like-btn" data-count="96">♡ <span>96</span></button>
+                <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="健康科普" data-title="避孕方式怎么选：一张表看懂常见方案与适配人群">
+          <img src="https://picsum.photos/seed/xwy3/640/420" alt="医生在诊室向就诊者解释健康科普资料的画面" loading="lazy">
+          <div class="article-body">
+            <span class="cat">健康科普</span>
+            <h3>避孕方式怎么选：一张表看懂常见方案与适配人群</h3>
+            <p>把方案、适用人群、注意事项与咨询要点列成对照表。信息只作为就诊前的准备，最终选择请与专业医生共同决定。</p>
+            <div class="article-foot">
+              <button class="author-link" data-author="顾南亭" data-bio="性屋娱乐健康科普审稿顾问，妇产科方向医师，负责避孕与体检类内容的医学核准。" data-role="医学审稿顾问">顾南亭</button>
+              <div class="action-group">
+                <button class="icon-btn like-btn" data-count="214">♡ <span>214</span></button>
+                <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="自我认知" data-title="独处也是一种亲密：自我认知如何影响关系质量">
+          <img src="https://picsum.photos/seed/xwy4/640/420" alt="一个人独自在窗边阅读的安静独处场景" loading="lazy">
+          <div class="article-body">
+            <span class="cat">自我认知</span>
+            <h3>独处也是一种亲密：自我认知如何影响关系质量</h3>
+            <p>能与自己舒服相处的人，更容易在关系中保持诚实。文章提供四组自问清单，帮助你分辨“需要”与“依赖”的差别。</p>
+            <div class="article-foot">
+              <button class="author-link" data-author="苏念" data-bio="性屋娱乐自我认知栏目作者，关注身体自信与边界建立，主理读者来信回信栏目。" data-role="专栏作者">苏念</button>
+              <div class="action-group">
+                <button class="icon-btn like-btn" data-count="73">♡ <span>73</span></button>
+                <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="关系沟通" data-title="当亲密需求不同步：三步骤重启一场不伤人的对话">
+          <img src="https://picsum.photos/seed/xwy5/640/420" alt="一对情侣面对面坐在餐桌旁耐心倾听对方的画面" loading="lazy">
+          <div class="article-body">
+            <span class="cat">关系沟通</span>
+            <h3>当亲密需求不同步：三步骤重启一场不伤人的对话</h3>
+            <p>不同步不等于不合适。把议题拆小、选对时间、允许暂停，是我们在大量读者来信中反复验证有效的三个动作。</p>
+            <div class="article-foot">
+              <button class="author-link" data-author="林知遥" data-bio="性屋娱乐关系沟通栏目主笔，长期关注亲密关系中的表达障碍与修复机制，累计撰写专题四十余篇。" data-role="特约专栏作者">林知遥</button>
+              <div class="action-group">
+                <button class="icon-btn like-btn" data-count="155">♡ <span>155</span></button>
+                <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="健康科普" data-title="隐私与边界：数字时代如何保护自己的亲密资料">
+          <img src="https://picsum.photos/seed/xwy6/640/420" alt="手机屏幕上显示隐私保护设置选项的近景照片" loading="lazy">
+          <div class="article-body">
+            <span class="cat">健康科普</span>
+            <h3>隐私与边界：数字时代如何保护自己的亲密资料</h3>
+            <p>从设备加密、账号权限到聊天记录留存，一份普通人也做得来的隐私清单。同时说明：哪些行为可能已经越过法律边界。</p>
+            <div class="article-foot">
+              <button class="author-link" data-author="顾南亭" data-bio="性屋娱乐健康科普审稿顾问，妇产科方向医师，负责避孕与体检类内容的医学核准。" data-role="医学审稿顾问">顾南亭</button>
+              <div class="action-group">
+                <button class="icon-btn like-btn" data-count="188">♡ <span>188</span></button>
+                <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="身心养护" data-title="关于“陪伴”的再定义：不一定要做什么，才叫在一起">
+          <img src="https://picsum.photos/seed/xwy7/640/420" alt="两个人并肩坐在长椅上安静看远处风景的陪伴场景" loading="lazy">
+          <div class="article-body">
+            <span class="cat">身心养护</span>
+            <h3>关于“陪伴”的再定义：不一定要做什么，才叫在一起</h3>
+            <p>低欲望阶段并不代表关系降温。文章梳理了异地与长期关系中，五种被读者验证过的低成本陪伴方式。</p>
+            <div class="article-foot">
+              <button class="author-link" data-author="苏念" data-bio="性屋娱乐自我认知栏目作者，关注身体自信与边界建立，主理读者来信回信栏目。" data-role="专栏作者">苏念</button>
+              <div class="action-group">
+                <button class="icon-btn like-btn" data-count="61">♡ <span>61</span></button>
+                <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="品牌观点" data-title="审美与同意：性屋娱乐编辑部关于内容分级的三条原则">
+          <img src="https://picsum.photos/seed/xwy8/640/420" alt="编辑部桌面上摊开的审稿笔记与校对稿件" loading="lazy">
+          <div class="article-body">
+            <span class="cat">品牌观点</span>
+            <h3>审美与同意：性屋娱乐编辑部关于内容分级的三条原则</h3>
+            <p>我们把“同意、尊重、不猎奇”写进选题流程，任何稿件都要通过三道审读。这篇文章公开了完整的分级标准与读者监督渠道。</p>
+            <div class="article-foot">
+              <button class="author-link" data-author="性屋娱乐编辑部" data-bio="负责品牌内容公约、分级标准与社区规则制定，欢迎读者就任何稿件的措辞与立场提出意见。" data-role="官方编辑团队">性屋娱乐编辑部</button>
+              <div class="action-group">
+                <button class="icon-btn like-btn" data-count="132">♡ <span>132</span></button>
+                <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="voices">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="tagline">读者声音 / VOICES</p>
+        <h2>他们在这里读完了一篇，然后写下回信</h2>
+        <p>读者来信经过授权后匿名整理，已隐去可识别个人身份的信息。</p>
+      </div>
+      <div class="voice-grid">
+        <div class="voice-card">
+          <blockquote>“第一次看到有人把沟通讲得这么具体，不是让我‘多理解对方’，而是告诉我下一句可以怎么说。” </blockquote>
+          <div class="voice-meta">
+            <img src="https://picsum.photos/seed/xwyv1/80/80" alt="读者头像：一位长期关注关系沟通栏目的女性读者" loading="lazy">
+            <div><strong>读者 · 31岁</strong><span>关注关系沟通栏目</span></div>
+          </div>
+        </div>
+        <div class="voice-card">
+          <blockquote>“健康科普那张对照表我打印出来带去门诊了，医生说问题问得很准。这是我第一次没在诊室里脸红。” </blockquote>
+          <div class="voice-meta">
+            <img src="https://picsum.photos/seed/xwyv2/80/80" alt="读者头像：一位关注健康科普栏目的年轻男性读者" loading="lazy">
+            <div><strong>读者 · 27岁</strong><span>关注健康科普栏目</span></div>
+          </div>
+        </div>
+        <div class="voice-card">
+          <blockquote>“陪伴那篇让我松了一口气。原来不是我热情变少了，是我们换了方式在一起。” </blockquote>
+          <div class="voice-meta">
+            <img src="https://picsum.photos/seed/xwyv3/80/80" alt="读者头像：一位处于异地关系中的读者" loading="lazy">
+            <div><strong>读者 · 35岁</strong><span>异地关系 · 三年</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="tagline">常见问题 / FAQ</p>
+        <h2>关于内容、隐私与联系方式的说明</h2>
+        <p>如果这里没有覆盖你的问题，欢迎通过页面下方的联系入口留言，我们在两个工作日内回复。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">性屋娱乐的内容适合哪些人阅读？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">本页面全部内容面向成年人，尤其适合正处在关系磨合期、希望获得系统健康知识、或想建立更清晰边界感的读者。我们不做任何形式的猎奇报道，也不针对未成年人提供相关内容。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">健康类文章的内容是如何审读的？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">涉及身体与健康的稿件会由特约医学顾问逐篇核对事实与表述，标注资料来源类型，并在文末说明内容的适用边界。文章只用于知识科普，不能替代面诊与个体化医疗建议。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">搜索与收藏会记录我的个人数据吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">本页面的搜索过滤、点赞与收藏均为浏览器端本地状态，不会上传到服务器，也不会跨设备同步。刷新或更换设备后，收藏状态会重置，这是我们刻意采用的隐私优先设计。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以投稿或提供选题线索吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">可以。页面底部设有投稿入口，提交后会进入编辑部的选题池。稿件需为原创首发，涉及个人经历的部分请自行隐去可识别身份的信息，我们会与你确认署名方式。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">发现内容有误或表述不当怎么办？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">请通过联系入口提交反馈，注明具体文章与段落。编辑部会在核对后公开修订说明，涉及医学事实的部分将同步顾问团队复核，修订记录不做隐藏处理。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="contact">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>性屋娱乐</h4>
+        <p>专注成年人两性健康科普与情感生活方式的内容品牌，我们相信坦诚、专业与尊重，是一切亲密话题讨论的前提。</p>
+        <p>官方站点：www.性屋娱乐 com</p>
+      </div>
+      <div>
+        <h4>快捷入口</h4>
+        <ul class="footer-links">
+          <li><a href="#about">品牌主张</a></li>
+          <li><a href="#columns">内容栏目</a></li>
+          <li><a href="#insights">精选资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与我们</h4>
+        <ul class="footer-links">
+          <li><a href="#" id="openSubmit">投稿入口</a></li>
+          <li><a href="#" id="copyLink">复制本页链接</a></li>
+          <li><a href="#voices">读者来信</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 性屋娱乐 · 面向成年人的亲密生活内容社区</span>
+      <span>本站内容为健康科普与生活方式参考，不作为医疗诊断依据</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="authorModal" hidden>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="authorModalTitle">
+    <button class="modal-close" data-close aria-label="关闭作者信息">✕</button>
+    <h3 id="authorModalTitle">作者信息</h3>
+    <p id="authorModalRole" style="color:var(--rose);font-size:.84rem;margin-bottom:.6rem;"></p>
+    <p id="authorModalBio"></p>
+  </div>
+</div>
+
+<div class="modal" id="submitModal" hidden>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="submitModalTitle">
+    <button class="modal-close" data-close aria-label="关闭投稿入口">✕</button>
+    <h3 id="submitModalTitle">投稿入口</h3>
+    <p>欢迎提交原创稿件或选题线索。内容方向包括关系沟通、身心养护、健康科普与自我认知，请附上三百字以内的内容提要与你希望使用的署名方式。</p>
+    <p>来稿请发送至编辑部邮箱：editor@xingwuyule.com，注明「投稿」。我们会在五个工作日内回复是否进入选题池。</p>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"性屋娱乐",
+  "alternateName":"www.性屋娱乐 com",
+  "url":"https://www.xingwuyule.com/",
+  "description":"性屋娱乐，专注成年人两性健康科普与情感生活方式，提供亲密关系沟通、身心养护与理性健康的成人娱乐观内容。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"性屋娱乐编辑部",
+    "description":"负责内容公约、分级标准与社区规则的官方编辑团队。"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 标签筛选 + 搜索过滤 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#articleGrid .article-card'));
+  var grid = document.getElementById('articleGrid');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var searchInput = document.getElementById('searchInput');
+  var currentFilter = 'all';
+
+  var emptyTip = document.createElement('div');
+  emptyTip.className = 'empty-tip';
+  emptyTip.textContent = '没有找到相关内容，试试换一个关键词，或点击「全部」查看所有资讯。';
+  emptyTip.style.display = 'none';
+  grid.appendChild(emptyTip);
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var catOk = (currentFilter === 'all') || (cat === currentFilter);
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('is-active'); });
+      btn.classList.add('is-active');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var span = btn.querySelector('span');
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent = base;
+        btn.setAttribute('aria-pressed','false');
+      }else{
+        btn.classList.add('liked');
+        span.textContent = base + 1;
+        btn.setAttribute('aria-pressed','true');
+        showToast('已点赞，感谢你的回应');
+      }
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入本地收藏' : '已取消收藏');
+    });
+  });
+
+  /* 作者信息弹窗 */
+  var authorModal = document.getElementById('authorModal');
+  var authorName = document.getElementById('authorModalTitle');
+  var authorRole = document.getElementById('authorModalRole');
+  var authorBio = document.getElementById('authorModalBio');
+
+  document.querySelectorAll('.author-link').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      authorName.textContent = btn.getAttribute('data-author') || '作者信息';
+      authorRole.textContent = btn.getAttribute('data-role') || '';
+      authorBio.textContent = btn.getAttribute('data-bio') || '';
+      authorModal.hidden = false;
+      authorModal.querySelector('.modal-close').focus();
+    });
+  });
+
+  /* 投稿入口弹窗 */
+  var submitModal = document.getElementById('submitModal');
+  document.getElementById('openSubmit').addEventListener('click', function(e){
+    e.preventDefault();
+    submitModal.hidden = false;
+    submitModal.querySelector('.modal-close').focus();
+  });
+
+  /* 关闭弹窗 */
+  document.querySelectorAll('.modal').forEach(function(modal){
+    modal.addEventListener('click', function(e){
+      if(e.target === modal || e.target.hasAttribute('data-close')){
+        modal.hidden = true;
+      }
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal').forEach(function(m){ m.hidden = true; });
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 复制链接 Toast */
+  document.getElementById('copyLink').addEventListener('click', function(e){
+    e.preventDefault();
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+    /* 导航高亮 */
+    var sections = ['about','columns','insights','voices','faq','contact'];
+    var offset = window.scrollY + 130;
+    var activeId = '';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= offset) activeId = id;
+    });
+    document.querySelectorAll('.nav-list a').forEach(function(a){
+      var href = a.getAttribute('href');
+      if(href === '#' + activeId){
+        a.classList.add('is-active');
+      }else{
+        a.classList.remove('is-active');
+      }
+    });
+  }, {passive:true});
+
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
